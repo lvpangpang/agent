@@ -1,0 +1,19 @@
+{
+  "name": "minimax-agent-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/free-port.js && nodemon src/index.js",
+    "dev:raw": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
